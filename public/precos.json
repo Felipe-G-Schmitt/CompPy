@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": "2026-11-27T23:38:09.400Z",
+  "atualizadoEm": "2026-11-28T20:31:59.427Z",
   "cotacaoDolar": 5.708200000000001,
-  "totalProdutos": 148,
+  "totalProdutos": 150,
   "produtos": [
     {
       "anuncio": "Apple iPhone 15 A3090 HN/A 128GB 6GB Ram Tela 6.1\" - Azul",
@@ -88,6 +88,13 @@
       "precoVenda": 5163.74
     },
     {
+      "anuncio": "iPhone 16 128GB A3287 HN/A White Sim Fisico + Esim Activado Lacrado",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 725,
+      "precoCusto": 4490.21,
+      "precoVenda": 5163.74
+    },
+    {
       "anuncio": "Apple iPhone 16 A3287 HN/A 128GB 8GB Ram Tela 6.1\" - Ultramarino",
       "loja": "Atacado Connect",
       "valorDolar": 730,
@@ -95,7 +102,7 @@
       "precoVenda": 5199.36
     },
     {
-      "anuncio": "iPhone 16 128GB A3287 HN/A White Sim Fisico + Esim Activado Lacrado",
+      "anuncio": "iPhone 16 128GB A3287 HN/A Ultramarine Sim Fisico + Esim",
       "loja": "Best Shop Paraguai",
       "valorDolar": 730,
       "precoCusto": 4521.18,
@@ -403,6 +410,13 @@
       "precoVenda": 6281.16
     },
     {
+      "anuncio": "Apple iPhone 17 A3520 Nano + Esim 256GB/8GB Ram de 6.3\" 48+48MP/18MP - White",
+      "loja": "Mega Eletro",
+      "valorDolar": 885,
+      "precoCusto": 5481.16,
+      "precoVenda": 6281.16
+    },
+    {
       "anuncio": "Apple iPhone 17 A3520 Nano + Esim 256GB/8GB Ram de 6.3\" 48+48MP/18MP - Sage",
       "loja": "Mega Eletrônicos",
       "valorDolar": 889,
@@ -548,6 +562,13 @@
       "valorDolar": 1125,
       "precoCusto": 6967.57,
       "precoVenda": 7767.57
+    },
+    {
+      "anuncio": "Apple iPhone 17 Pro A3256 Dual 256 GB - Cosmic Orange",
+      "loja": "Nissei",
+      "valorDolar": 1179,
+      "precoCusto": 7302.02,
+      "precoVenda": 8102.02
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3523 Dual 256 GB MG8H4BE/A - Cosmic Orange",
@@ -725,13 +746,6 @@
       "precoVenda": 8729.36
     },
     {
-      "anuncio": "iPhone 17 Pro Max 256GB A3525 JP/A Esim Silver",
-      "loja": "Best Shop Paraguai",
-      "valorDolar": 1248,
-      "precoCusto": 7729.36,
-      "precoVenda": 8729.36
-    },
-    {
       "anuncio": "Apple iPhone 17 Pro Max A3525 AA 256GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1255,
@@ -747,13 +761,6 @@
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Silver",
-      "loja": "Mega Eletro",
-      "valorDolar": 1270,
-      "precoCusto": 7865.61,
-      "precoVenda": 8865.61
-    },
-    {
-      "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Silver",
       "loja": "Mega Eletrônicos",
       "valorDolar": 1280,
       "precoCusto": 7927.55,
@@ -762,6 +769,13 @@
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 LL 256GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
+      "valorDolar": 1280,
+      "precoCusto": 7927.55,
+      "precoVenda": 8927.55
+    },
+    {
+      "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Silver",
+      "loja": "Mega Eletro",
       "valorDolar": 1280,
       "precoCusto": 7927.55,
       "precoVenda": 8927.55
@@ -928,6 +942,13 @@
       "precoVenda": 3540.27
     },
     {
+      "anuncio": "Apple iPad 11TH Geração (A16) MD3Y4LL/A Silver 128GB Wi-Fi",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 438,
+      "precoCusto": 2712.71,
+      "precoVenda": 3540.27
+    },
+    {
       "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4A4LL 128GB 11\" 12MP/12MP - Blue",
       "loja": "Mega Eletrônicos",
       "valorDolar": 439,
@@ -993,13 +1014,6 @@
     {
       "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD3Y4LL 128GB 11\" 12MP/12MP - Silver",
       "loja": "Mega Eletrônicos",
-      "valorDolar": 445,
-      "precoCusto": 2756.06,
-      "precoVenda": 3596.85
-    },
-    {
-      "anuncio": "Apple iPad 11TH Geração (A16) MD3Y4LL/A Silver 128GB Wi-Fi",
-      "loja": "Best Shop Paraguai",
       "valorDolar": 445,
       "precoCusto": 2756.06,
       "precoVenda": 3596.85
