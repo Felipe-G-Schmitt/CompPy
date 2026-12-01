@@ -1,784 +1,966 @@
 {
-  "atualizadoEm": "2026-11-30T12:09:54.386Z",
-  "cotacaoDolar": 5.6936,
-  "totalProdutos": 111,
+  "atualizadoEm": "2026-12-01T12:09:16.316Z",
+  "cotacaoDolar": 5.6938,
+  "totalProdutos": 137,
   "produtos": [
     {
       "anuncio": "Apple iPhone 15 A3090 HN/A 128GB 6GB Ram Tela 6.1\" - Azul",
       "loja": "Atacado Connect",
       "valorDolar": 630,
-      "precoCusto": 3891.86,
-      "precoVenda": 4475.64
+      "precoCusto": 3892,
+      "precoVenda": 4475.8
     },
     {
       "anuncio": "Apple iPhone 15 A3090 Nano + Esim 128GB/6GB Ram de 6.1\" 48+12MP/12MP - Black",
       "loja": "Mega Eletrônicos",
       "valorDolar": 632,
-      "precoCusto": 3904.22,
-      "precoVenda": 4489.85
+      "precoCusto": 3904.35,
+      "precoVenda": 4490.01
     },
     {
       "anuncio": "Apple iPhone 15 A3090 Nano + Esim 128GB/6GB Ram de 6.1\" 48+12MP/12MP - Blue",
       "loja": "Mega Eletrônicos",
       "valorDolar": 632,
-      "precoCusto": 3904.22,
-      "precoVenda": 4489.85
+      "precoCusto": 3904.35,
+      "precoVenda": 4490.01
+    },
+    {
+      "anuncio": "iPhone 15 128GB A3090 128GB Blue HN",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 632,
+      "precoCusto": 3904.35,
+      "precoVenda": 4490.01
+    },
+    {
+      "anuncio": "Apple iPhone 15 A3090 Nano + Esim 128GB/6GB Ram de 6.1\" 48+12MP/12MP - Black",
+      "loja": "Mega Eletro",
+      "valorDolar": 632,
+      "precoCusto": 3904.35,
+      "precoVenda": 4490.01
+    },
+    {
+      "anuncio": "Apple iPhone 15 A3090 Nano + Esim 128GB/6GB Ram de 6.1\" 48+12MP/12MP - Blue",
+      "loja": "Mega Eletro",
+      "valorDolar": 632,
+      "precoCusto": 3904.35,
+      "precoVenda": 4490.01
     },
     {
       "anuncio": "Apple iPhone 15 A3090 HN/A 128GB 6GB Ram Tela 6.1\" - Preto",
       "loja": "Atacado Connect",
       "valorDolar": 635,
-      "precoCusto": 3922.75,
-      "precoVenda": 4511.16
+      "precoCusto": 3922.89,
+      "precoVenda": 4511.32
     },
     {
-      "anuncio": "Apple iPhone 15 A3090 Nano + Esim 128GB/6GB Ram de 6.1\" 48+12MP/12MP - Black",
-      "loja": "Mega Eletro",
-      "valorDolar": 639,
-      "precoCusto": 3947.46,
-      "precoVenda": 4539.58
-    },
-    {
-      "anuncio": "Apple iPhone 15 A3090 Nano + Esim 128GB/6GB Ram de 6.1\" 48+12MP/12MP - Blue",
-      "loja": "Mega Eletro",
-      "valorDolar": 639,
-      "precoCusto": 3947.46,
-      "precoVenda": 4539.58
+      "anuncio": "iPhone 15 128GB A3090 128GB Black HN",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 635,
+      "precoCusto": 3922.89,
+      "precoVenda": 4511.32
     },
     {
       "anuncio": "Apple iPhone 15 A3090 128 GB - Midnight",
       "loja": "Nissei",
       "valorDolar": 642,
-      "precoCusto": 3965.99,
-      "precoVenda": 4560.89
+      "precoCusto": 3966.13,
+      "precoVenda": 4561.05
     },
     {
       "anuncio": "Apple iPhone 15 A3090 128 GB - Blue",
       "loja": "Nissei",
       "valorDolar": 642,
-      "precoCusto": 3965.99,
-      "precoVenda": 4560.89
-    },
-    {
-      "anuncio": "iPhone 15 128GB A3090 128GB Black HN",
-      "loja": "Best Shop Paraguai",
-      "valorDolar": 645,
-      "precoCusto": 3984.52,
-      "precoVenda": 4582.2
-    },
-    {
-      "anuncio": "iPhone 15 128GB A3090 128GB Blue HN",
-      "loja": "Best Shop Paraguai",
-      "valorDolar": 645,
-      "precoCusto": 3984.52,
-      "precoVenda": 4582.2
+      "precoCusto": 3966.13,
+      "precoVenda": 4561.05
     },
     {
       "anuncio": "Apple iPhone 16 A3287 HN/A 128GB 8GB Ram Tela 6.1\" - Verde",
       "loja": "Atacado Connect",
       "valorDolar": 725,
-      "precoCusto": 4478.73,
-      "precoVenda": 5150.54
+      "precoCusto": 4478.89,
+      "precoVenda": 5150.72
     },
     {
       "anuncio": "Apple iPhone 16 A3287 HN/A 128GB 8GB Ram Tela 6.1\" - Preto",
       "loja": "Atacado Connect",
       "valorDolar": 725,
-      "precoCusto": 4478.73,
-      "precoVenda": 5150.54
+      "precoCusto": 4478.89,
+      "precoVenda": 5150.72
     },
     {
       "anuncio": "iPhone 16 128GB A3287 HN/A White Sim Fisico + Esim Activado Lacrado",
       "loja": "Best Shop Paraguai",
       "valorDolar": 725,
-      "precoCusto": 4478.73,
-      "precoVenda": 5150.54
+      "precoCusto": 4478.89,
+      "precoVenda": 5150.72
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Black",
       "loja": "Mega Eletrônicos",
       "valorDolar": 729,
-      "precoCusto": 4503.44,
-      "precoVenda": 5178.95
+      "precoCusto": 4503.6,
+      "precoVenda": 5179.14
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - White",
       "loja": "Mega Eletrônicos",
       "valorDolar": 729,
-      "precoCusto": 4503.44,
-      "precoVenda": 5178.95
+      "precoCusto": 4503.6,
+      "precoVenda": 5179.14
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Teal",
       "loja": "Mega Eletrônicos",
       "valorDolar": 729,
-      "precoCusto": 4503.44,
-      "precoVenda": 5178.95
+      "precoCusto": 4503.6,
+      "precoVenda": 5179.14
+    },
+    {
+      "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - White",
+      "loja": "Mega Eletro",
+      "valorDolar": 729,
+      "precoCusto": 4503.6,
+      "precoVenda": 5179.14
+    },
+    {
+      "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Black",
+      "loja": "Mega Eletro",
+      "valorDolar": 729,
+      "precoCusto": 4503.6,
+      "precoVenda": 5179.14
+    },
+    {
+      "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Teal",
+      "loja": "Mega Eletro",
+      "valorDolar": 729,
+      "precoCusto": 4503.6,
+      "precoVenda": 5179.14
     },
     {
       "anuncio": "Apple iPhone 16 A3287 HN/A 128GB 8GB Ram Tela 6.1\" - Ultramarino",
       "loja": "Atacado Connect",
       "valorDolar": 730,
-      "precoCusto": 4509.62,
-      "precoVenda": 5186.06
+      "precoCusto": 4509.77,
+      "precoVenda": 5186.24
     },
     {
       "anuncio": "iPhone 16 128GB A3287 HN/A Ultramarine Sim Fisico + Esim",
       "loja": "Best Shop Paraguai",
       "valorDolar": 730,
-      "precoCusto": 4509.62,
-      "precoVenda": 5186.06
+      "precoCusto": 4509.77,
+      "precoVenda": 5186.24
     },
     {
       "anuncio": "Apple iPhone 16 A3286 3J/A 128GB 8GB Ram Tela 6.1\" - Verde Acinzentado",
       "loja": "Atacado Connect",
       "valorDolar": 735,
-      "precoCusto": 4540.5,
-      "precoVenda": 5221.58
+      "precoCusto": 4540.66,
+      "precoVenda": 5221.76
     },
     {
       "anuncio": "Apple iPhone 16 A3287 HN/A 128GB Tela 6.1\" - Branco",
       "loja": "Atacado Connect",
       "valorDolar": 735,
-      "precoCusto": 4540.5,
-      "precoVenda": 5221.58
+      "precoCusto": 4540.66,
+      "precoVenda": 5221.76
     },
     {
       "anuncio": "iPhone 16 128GB A3287 HN/A Teal Sim Fisico + Esim",
       "loja": "Best Shop Paraguai",
       "valorDolar": 735,
-      "precoCusto": 4540.5,
-      "precoVenda": 5221.58
+      "precoCusto": 4540.66,
+      "precoVenda": 5221.76
     },
     {
       "anuncio": "Apple iPhone 16 A3287 HN/A 128GB 8GB Ram Tela 6.1\" - Rosa",
       "loja": "Atacado Connect",
       "valorDolar": 738,
-      "precoCusto": 4559.04,
-      "precoVenda": 5242.89
-    },
-    {
-      "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Teal",
-      "loja": "Mega Eletro",
-      "valorDolar": 739,
-      "precoCusto": 4565.21,
-      "precoVenda": 5250
+      "precoCusto": 4559.2,
+      "precoVenda": 5243.08
     },
     {
       "anuncio": "Apple iPhone 16 A3286 3J/A 128GB 8GB Ram Tela 6.1\" - Preto",
       "loja": "Atacado Connect",
       "valorDolar": 740,
-      "precoCusto": 4571.39,
-      "precoVenda": 5257.1
+      "precoCusto": 4571.55,
+      "precoVenda": 5257.28
     },
     {
       "anuncio": "Apple iPhone 16 A3286 3J/A 128GB 8GB Ram Tela 6.1\" - Branco",
       "loja": "Atacado Connect",
       "valorDolar": 740,
-      "precoCusto": 4571.39,
-      "precoVenda": 5257.1
+      "precoCusto": 4571.55,
+      "precoVenda": 5257.28
     },
     {
       "anuncio": "iPhone 16 128GB A3287 HN/A White Sim Fisico + Esim",
       "loja": "Best Shop Paraguai",
       "valorDolar": 740,
-      "precoCusto": 4571.39,
-      "precoVenda": 5257.1
+      "precoCusto": 4571.55,
+      "precoVenda": 5257.28
     },
     {
       "anuncio": "iPhone 16 128GB A3287 HN/A Pink Sim Fisico + Esim",
       "loja": "Best Shop Paraguai",
       "valorDolar": 740,
-      "precoCusto": 4571.39,
-      "precoVenda": 5257.1
+      "precoCusto": 4571.55,
+      "precoVenda": 5257.28
     },
     {
       "anuncio": "iPhone 16 128GB A3287 HN/A Black Sim Fisico + Esim",
       "loja": "Best Shop Paraguai",
       "valorDolar": 740,
-      "precoCusto": 4571.39,
-      "precoVenda": 5257.1
+      "precoCusto": 4571.55,
+      "precoVenda": 5257.28
     },
     {
       "anuncio": "Apple iPhone 16 A3287 128 GB - Teal",
       "loja": "Nissei",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 128 GB - Blue",
       "loja": "Nissei",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 128 GB - Branco",
       "loja": "Nissei",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 128 GB - Pink",
       "loja": "Nissei",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 128 GB - Black",
       "loja": "Nissei",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Black (s/Lacre)",
       "loja": "Mega Eletrônicos",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3286 Nano + Esim 128GB/8GB Ram de 6.1\" 48 + 12MP/12MP - Black",
       "loja": "Mega Eletrônicos",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Teal (s/Lacre)",
       "loja": "Mega Eletrônicos",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - White (s Lacre)",
       "loja": "Mega Eletrônicos",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Black (s/Lacre)",
       "loja": "Mega Eletro",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
-    },
-    {
-      "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - White",
-      "loja": "Mega Eletro",
-      "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
-    },
-    {
-      "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Black",
-      "loja": "Mega Eletro",
-      "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3286 Nano + Esim 128GB/8GB Ram de 6.1\" 48 + 12MP/12MP - Black",
       "loja": "Mega Eletro",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - Teal (s/Lacre)",
       "loja": "Mega Eletro",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
     },
     {
       "anuncio": "Apple iPhone 16 A3287 Nano + Esim 128GB/8GB Ram de 6.1\" 48+12MP/12MP - White (s Lacre)",
       "loja": "Mega Eletro",
       "valorDolar": 745,
-      "precoCusto": 4602.28,
-      "precoVenda": 5292.62
+      "precoCusto": 4602.44,
+      "precoVenda": 5292.81
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 LZ 256GB 8GB Ram Tela 6.3\" - Sálvia (Ativo Julho/2026)",
+      "loja": "Atacado Connect",
+      "valorDolar": 862,
+      "precoCusto": 5325.24,
+      "precoVenda": 6125.24
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 Nano + Esim 256GB/8GB Ram de 6.3\" 48+48MP/18MP - White",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 880,
+      "precoCusto": 5436.44,
+      "precoVenda": 6236.44
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 Nano + Esim 256GB/8GB Ram de 6.3\" 48+48MP/18MP - Black",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 880,
+      "precoCusto": 5436.44,
+      "precoVenda": 6236.44
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 Nano + Esim 256GB/8GB Ram de 6.3\" 48+48MP/18MP - Lavender",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 880,
+      "precoCusto": 5436.44,
+      "precoVenda": 6236.44
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 Nano + Esim 256GB/8GB Ram de 6.3\" 48+48MP/18MP - Lavender",
+      "loja": "Mega Eletro",
+      "valorDolar": 880,
+      "precoCusto": 5436.44,
+      "precoVenda": 6236.44
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3519 4J 256GB 8GB Ram Tela 6.3\" - Lavanda",
+      "loja": "Atacado Connect",
+      "valorDolar": 885,
+      "precoCusto": 5467.33,
+      "precoVenda": 6267.33
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3519 4J 256GB 8GB Ram Tela 6.3\" - Branco",
+      "loja": "Atacado Connect",
+      "valorDolar": 885,
+      "precoCusto": 5467.33,
+      "precoVenda": 6267.33
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 HN 256GB 8GB Ram Tela 6.3\" - Branco",
+      "loja": "Atacado Connect",
+      "valorDolar": 885,
+      "precoCusto": 5467.33,
+      "precoVenda": 6267.33
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 HN 256GB 8GB Ram Tela 6.3\" - Preto",
+      "loja": "Atacado Connect",
+      "valorDolar": 885,
+      "precoCusto": 5467.33,
+      "precoVenda": 6267.33
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3519 4J 256GB 8GB Ram Tela 6.3\" - Preto",
+      "loja": "Atacado Connect",
+      "valorDolar": 885,
+      "precoCusto": 5467.33,
+      "precoVenda": 6267.33
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 HN 256GB 8GB Ram Tela 6.3\" - Lavanda",
+      "loja": "Atacado Connect",
+      "valorDolar": 885,
+      "precoCusto": 5467.33,
+      "precoVenda": 6267.33
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3519 VC/A Esim Sage",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 890,
+      "precoCusto": 5498.22,
+      "precoVenda": 6298.22
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3519 4J/A Esim Sage",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 890,
+      "precoCusto": 5498.22,
+      "precoVenda": 6298.22
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3520 HN/A Sage Sim Fisico + Esim",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 890,
+      "precoCusto": 5498.22,
+      "precoVenda": 6298.22
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3520 HN/A Black Sim Fisico + Esim",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 890,
+      "precoCusto": 5498.22,
+      "precoVenda": 6298.22
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3520 HN/A Lavander Sim Fisico + Esim",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 890,
+      "precoCusto": 5498.22,
+      "precoVenda": 6298.22
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3520 HN/A White Sim Fisico + Esim",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 895,
+      "precoCusto": 5529.11,
+      "precoVenda": 6329.11
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3520 HN/A Blue Sim Fisico + Esim",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 898,
+      "precoCusto": 5547.64,
+      "precoVenda": 6347.64
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 256 GB - Azul Névoa",
+      "loja": "Nissei",
+      "valorDolar": 915,
+      "precoCusto": 5652.66,
+      "precoVenda": 6452.66
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 Dual 256 GB - Sage",
+      "loja": "Nissei",
+      "valorDolar": 915,
+      "precoCusto": 5652.66,
+      "precoVenda": 6452.66
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3519 Dual 256 GB - Sage",
+      "loja": "Nissei",
+      "valorDolar": 915,
+      "precoCusto": 5652.66,
+      "precoVenda": 6452.66
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 256 GB - Preto",
+      "loja": "Nissei",
+      "valorDolar": 915,
+      "precoCusto": 5652.66,
+      "precoVenda": 6452.66
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3519 Dual 256 GB - Sage",
+      "loja": "Nissei",
+      "valorDolar": 915,
+      "precoCusto": 5652.66,
+      "precoVenda": 6452.66
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3520 Dual 256 GB - Lavander",
+      "loja": "Nissei",
+      "valorDolar": 915,
+      "precoCusto": 5652.66,
+      "precoVenda": 6452.66
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3258 Dual 256 GB - Mist Blue",
+      "loja": "Nissei",
+      "valorDolar": 959,
+      "precoCusto": 5924.48,
+      "precoVenda": 6724.48
+    },
+    {
+      "anuncio": "Apple iPhone 17 A3258 Dual 256 GB - White",
+      "loja": "Nissei",
+      "valorDolar": 959,
+      "precoCusto": 5924.48,
+      "precoVenda": 6724.48
+    },
+    {
+      "anuncio": "iPhone 17 256GB A3258 LL/A Esim Lavender",
+      "loja": "Best Shop Paraguai",
+      "valorDolar": 960,
+      "precoCusto": 5930.66,
+      "precoVenda": 6730.66
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3522 Ah 256GB Esim Tela 6.3\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1122,
-      "precoCusto": 6931.22,
-      "precoVenda": 7731.22
+      "precoCusto": 6931.46,
+      "precoVenda": 7731.46
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3522 4J 256GB Esim Tela 6.3\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1125,
-      "precoCusto": 6949.75,
-      "precoVenda": 7749.75
+      "precoCusto": 6949.99,
+      "precoVenda": 7749.99
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3256 Dual 256 GB - Cosmic Orange",
       "loja": "Nissei",
       "valorDolar": 1179,
-      "precoCusto": 7283.34,
-      "precoVenda": 8083.34
+      "precoCusto": 7283.59,
+      "precoVenda": 8083.59
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3523 Dual 256 GB MG8H4BE/A - Cosmic Orange",
       "loja": "Nissei",
       "valorDolar": 1225,
-      "precoCusto": 7567.51,
-      "precoVenda": 8367.51
+      "precoCusto": 7567.77,
+      "precoVenda": 8367.77
     },
     {
       "anuncio": "iPhone 17 Pro 512GB A3522 Ah/A Esim Cosmic Orange",
       "loja": "Best Shop Paraguai",
       "valorDolar": 1350,
-      "precoCusto": 8339.7,
-      "precoVenda": 9139.7
+      "precoCusto": 8339.99,
+      "precoVenda": 9139.99
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3256 Dual 512 GB - Cosmic Orange",
       "loja": "Nissei",
       "valorDolar": 1390,
-      "precoCusto": 8586.8,
-      "precoVenda": 9386.8
+      "precoCusto": 8587.1,
+      "precoVenda": 9387.1
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3256 Dual 512 GB - Silver",
       "loja": "Nissei",
       "valorDolar": 1390,
-      "precoCusto": 8586.8,
-      "precoVenda": 9386.8
+      "precoCusto": 8587.1,
+      "precoVenda": 9387.1
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3256 Dual 512 GB - Deep Blue",
       "loja": "Nissei",
       "valorDolar": 1390,
-      "precoCusto": 8586.8,
-      "precoVenda": 9386.8
+      "precoCusto": 8587.1,
+      "precoVenda": 9387.1
     },
     {
       "anuncio": "Apple iPhone 17 Pro A3522 4J 512GB Esim Tela 6.3\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1390,
-      "precoCusto": 8586.8,
-      "precoVenda": 9386.8
-    },
-    {
-      "anuncio": "Apple iPhone 17 Pro A3523 Be 512GB 12GB Ram Esim Tela 6.3\" - Laranja Cósmico (Anatel)",
-      "loja": "Atacado Connect",
-      "valorDolar": 1400,
-      "precoCusto": 8648.58,
-      "precoVenda": 9448.58
+      "precoCusto": 8587.1,
+      "precoVenda": 9387.1
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 Ah 256GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1165,
-      "precoCusto": 7196.85,
-      "precoVenda": 8196.85
+      "precoCusto": 7197.11,
+      "precoVenda": 8197.11
     },
     {
       "anuncio": "iPhone 17 Pro Max 256GB A3525 Ah/A Esim Cosmic Orange",
       "loja": "Best Shop Paraguai",
       "valorDolar": 1190,
-      "precoCusto": 7351.29,
-      "precoVenda": 8351.29
+      "precoCusto": 7351.55,
+      "precoVenda": 8351.55
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 256GB Esim Tela 6.9\" - Azul Intenso",
       "loja": "Atacado Connect",
       "valorDolar": 1195,
-      "precoCusto": 7382.18,
-      "precoVenda": 8382.18
+      "precoCusto": 7382.44,
+      "precoVenda": 8382.44
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 Ah 256GB Esim Tela 6.9\" - Azul Intenso",
       "loja": "Atacado Connect",
       "valorDolar": 1205,
-      "precoCusto": 7443.95,
-      "precoVenda": 8443.95
+      "precoCusto": 7444.22,
+      "precoVenda": 8444.22
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 LL 256GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1210,
-      "precoCusto": 7474.84,
-      "precoVenda": 8474.84
-    },
-    {
-      "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Deep Blue (CX Feia s/ Lacre)",
-      "loja": "Mega Eletrônicos",
-      "valorDolar": 1220,
-      "precoCusto": 7536.62,
-      "precoVenda": 8536.62
+      "precoCusto": 7475.11,
+      "precoVenda": 8475.11
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Deep Blue (Ativado) (s/ Lacre)",
       "loja": "Mega Eletrônicos",
       "valorDolar": 1220,
-      "precoCusto": 7536.62,
-      "precoVenda": 8536.62
+      "precoCusto": 7536.88,
+      "precoVenda": 8536.88
+    },
+    {
+      "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Deep Blue (CX Feia s/ Lacre)",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 1220,
+      "precoCusto": 7536.88,
+      "precoVenda": 8536.88
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Cosmic Orange",
       "loja": "Mega Eletrônicos",
       "valorDolar": 1220,
-      "precoCusto": 7536.62,
-      "precoVenda": 8536.62
-    },
-    {
-      "anuncio": "iPhone 17 Pro Max 256GB A3525 Ah/A Esim Deep Blue",
-      "loja": "Best Shop Paraguai",
-      "valorDolar": 1220,
-      "precoCusto": 7536.62,
-      "precoVenda": 8536.62
+      "precoCusto": 7536.88,
+      "precoVenda": 8536.88
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Deep Blue (Ativado) (s/ Lacre)",
       "loja": "Mega Eletro",
       "valorDolar": 1220,
-      "precoCusto": 7536.62,
-      "precoVenda": 8536.62
+      "precoCusto": 7536.88,
+      "precoVenda": 8536.88
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Deep Blue (CX Feia s/ Lacre)",
       "loja": "Mega Eletro",
       "valorDolar": 1220,
-      "precoCusto": 7536.62,
-      "precoVenda": 8536.62
+      "precoCusto": 7536.88,
+      "precoVenda": 8536.88
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Cosmic Orange",
       "loja": "Mega Eletro",
       "valorDolar": 1220,
-      "precoCusto": 7536.62,
-      "precoVenda": 8536.62
+      "precoCusto": 7536.88,
+      "precoVenda": 8536.88
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Deep Blue",
       "loja": "Nissei",
       "valorDolar": 1230,
-      "precoCusto": 7598.39,
-      "precoVenda": 8598.39
+      "precoCusto": 7598.66,
+      "precoVenda": 8598.66
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Cosmic Orange",
       "loja": "Nissei",
       "valorDolar": 1230,
-      "precoCusto": 7598.39,
-      "precoVenda": 8598.39
+      "precoCusto": 7598.66,
+      "precoVenda": 8598.66
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 Ah 256GB Esim Tela 6.9\" - Prata",
       "loja": "Atacado Connect",
       "valorDolar": 1240,
-      "precoCusto": 7660.17,
-      "precoVenda": 8660.17
+      "precoCusto": 7660.44,
+      "precoVenda": 8660.44
+    },
+    {
+      "anuncio": "Apple iPhone 17 Pro Max A3257 LL 256GB 12GB Ram Esim Tela 6.9\" - Azul",
+      "loja": "Atacado Connect",
+      "valorDolar": 1245,
+      "precoCusto": 7691.33,
+      "precoVenda": 8691.33
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 256GB Esim Tela 6.9\" - Prata",
       "loja": "Atacado Connect",
       "valorDolar": 1248,
-      "precoCusto": 7709.59,
-      "precoVenda": 8709.59
+      "precoCusto": 7709.86,
+      "precoVenda": 8709.86
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 AA 256GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1255,
-      "precoCusto": 7752.83,
-      "precoVenda": 8752.83
-    },
-    {
-      "anuncio": "Apple iPhone 17 Pro Max A3257 LL 256GB 12GB Ram Esim Tela 6.9\" - Azul",
-      "loja": "Atacado Connect",
-      "valorDolar": 1255,
-      "precoCusto": 7752.83,
-      "precoVenda": 8752.83
-    },
-    {
-      "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Silver",
-      "loja": "Mega Eletrônicos",
-      "valorDolar": 1280,
-      "precoCusto": 7907.27,
-      "precoVenda": 8907.27
+      "precoCusto": 7753.11,
+      "precoVenda": 8753.11
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 LL 256GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1280,
-      "precoCusto": 7907.27,
-      "precoVenda": 8907.27
+      "precoCusto": 7907.55,
+      "precoVenda": 8907.55
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Silver",
       "loja": "Mega Eletro",
       "valorDolar": 1280,
-      "precoCusto": 7907.27,
-      "precoVenda": 8907.27
+      "precoCusto": 7907.55,
+      "precoVenda": 8907.55
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 256GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1285,
-      "precoCusto": 7938.16,
-      "precoVenda": 8938.16
+      "precoCusto": 7938.44,
+      "precoVenda": 8938.44
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 256GB Esim Tela 6.9\" - Azul Intenso",
       "loja": "Atacado Connect",
       "valorDolar": 1285,
-      "precoCusto": 7938.16,
-      "precoVenda": 8938.16
+      "precoCusto": 7938.44,
+      "precoVenda": 8938.44
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 256GB Esim Tela 6.9\" - Prata",
       "loja": "Atacado Connect",
       "valorDolar": 1288,
-      "precoCusto": 7956.69,
-      "precoVenda": 8956.69
+      "precoCusto": 7956.97,
+      "precoVenda": 8956.97
+    },
+    {
+      "anuncio": "Apple iPhone 17 Pro Max A3257 Esim 256GB/12GB Ram de 6.9\" 48+48+48MP/18MP - Silver",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 1299,
+      "precoCusto": 8024.93,
+      "precoVenda": 9024.93
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Dual 256 GB - Silver",
       "loja": "Nissei",
       "valorDolar": 1300,
-      "precoCusto": 8030.82,
-      "precoVenda": 9030.82
+      "precoCusto": 8031.1,
+      "precoVenda": 9031.1
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3526 Dual 256 GB MFYN4BE/A - Cosmic Orange",
       "loja": "Nissei",
       "valorDolar": 1335,
-      "precoCusto": 8247.04,
-      "precoVenda": 9247.04
+      "precoCusto": 8247.33,
+      "precoVenda": 9247.33
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3526 Dual 256 GB MFYP4BE/A - Deep Blue",
       "loja": "Nissei",
       "valorDolar": 1335,
-      "precoCusto": 8247.04,
-      "precoVenda": 9247.04
+      "precoCusto": 8247.33,
+      "precoVenda": 9247.33
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 Ah 512GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1384,
-      "precoCusto": 8549.74,
-      "precoVenda": 9549.74
+      "precoCusto": 8550.04,
+      "precoVenda": 9550.04
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 512GB Esim Tela 6.9\" - Laranja Cósmico",
       "loja": "Atacado Connect",
       "valorDolar": 1384,
-      "precoCusto": 8549.74,
-      "precoVenda": 9549.74
+      "precoCusto": 8550.04,
+      "precoVenda": 9550.04
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 512GB Esim Tela 6.9\" - Prata",
       "loja": "Atacado Connect",
       "valorDolar": 1399,
-      "precoCusto": 8642.4,
-      "precoVenda": 9642.4
+      "precoCusto": 8642.7,
+      "precoVenda": 9642.7
     },
     {
       "anuncio": "iPhone 17 Pro Max 512GB A3522 Ah/A Esim Silver",
       "loja": "Best Shop Paraguai",
       "valorDolar": 1400,
-      "precoCusto": 8648.58,
-      "precoVenda": 9648.58
-    },
-    {
-      "anuncio": "iPhone 17 Pro Max 512GB A3525 JP/A Esim Silver",
-      "loja": "Best Shop Paraguai",
-      "valorDolar": 1400,
-      "precoCusto": 8648.58,
-      "precoVenda": 9648.58
+      "precoCusto": 8648.88,
+      "precoVenda": 9648.88
     },
     {
       "anuncio": "iPhone 17 Pro Max 512GB A3525 Ah/A Esim Orange",
       "loja": "Best Shop Paraguai",
       "valorDolar": 1400,
-      "precoCusto": 8648.58,
-      "precoVenda": 9648.58
+      "precoCusto": 8648.88,
+      "precoVenda": 9648.88
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 Ah 512GB Esim Tela 6.9\" - Azul Intenso",
       "loja": "Atacado Connect",
       "valorDolar": 1420,
-      "precoCusto": 8772.13,
-      "precoVenda": 9772.13
+      "precoCusto": 8772.44,
+      "precoVenda": 9772.44
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3525 4J 512GB Esim Tela 6.9\" - Azul Intenso",
       "loja": "Atacado Connect",
       "valorDolar": 1420,
-      "precoCusto": 8772.13,
-      "precoVenda": 9772.13
+      "precoCusto": 8772.44,
+      "precoVenda": 9772.44
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3526 Be 512GB 12GB Ram Tela 6.9\" - Laranja (Anatel)",
       "loja": "Atacado Connect",
       "valorDolar": 1450,
-      "precoCusto": 8957.46,
-      "precoVenda": 9957.46
+      "precoCusto": 8957.77,
+      "precoVenda": 9957.77
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Dual 512 GB - Deep Blue",
       "loja": "Nissei",
       "valorDolar": 1475,
-      "precoCusto": 9111.9,
-      "precoVenda": 10111.9
+      "precoCusto": 9112.22,
+      "precoVenda": 10112.22
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Dual 512 GB - Silver",
       "loja": "Nissei",
       "valorDolar": 1475,
-      "precoCusto": 9111.9,
-      "precoVenda": 10111.9
+      "precoCusto": 9112.22,
+      "precoVenda": 10112.22
     },
     {
       "anuncio": "Apple iPhone 17 Pro Max A3257 Dual 512 GB - Cosmic Orange",
       "loja": "Nissei",
       "valorDolar": 1475,
-      "precoCusto": 9111.9,
-      "precoVenda": 10111.9
+      "precoCusto": 9112.22,
+      "precoVenda": 10112.22
     },
     {
       "anuncio": "Apple iPad 11TH Geracao (A16) MD4D4LL/A Yellow 128GB Wifi",
       "loja": "Best Shop Paraguai",
       "valorDolar": 415,
-      "precoCusto": 2563.69,
-      "precoVenda": 3345.79
+      "precoCusto": 2563.78,
+      "precoVenda": 3345.9
     },
     {
       "anuncio": "Apple iPad 11ª Geração MD4A4LL/A 10.9\" Wifi Chip A16 Bionic 128GB - Azul",
       "loja": "Atacado Connect",
       "valorDolar": 430,
-      "precoCusto": 2656.35,
-      "precoVenda": 3466.72
+      "precoCusto": 2656.44,
+      "precoVenda": 3466.84
     },
     {
       "anuncio": "Apple iPad 11ª Geração MD4E4LL/A Wifi 10.9\" Chip A16 Bionic 128GB - Rosa",
       "loja": "Atacado Connect",
       "valorDolar": 430,
-      "precoCusto": 2656.35,
-      "precoVenda": 3466.72
+      "precoCusto": 2656.44,
+      "precoVenda": 3466.84
+    },
+    {
+      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4A4LL 128GB 11\" 12MP/12MP - Blue",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 430,
+      "precoCusto": 2656.44,
+      "precoVenda": 3466.84
+    },
+    {
+      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4E4LL 128GB 11\" 12MP/12MP - Pink",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 430,
+      "precoCusto": 2656.44,
+      "precoVenda": 3466.84
+    },
+    {
+      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4D4LL 128GB 11\" 12MP/12MP - Yellow",
+      "loja": "Mega Eletrônicos",
+      "valorDolar": 430,
+      "precoCusto": 2656.44,
+      "precoVenda": 3466.84
     },
     {
       "anuncio": "Apple iPad 11TH Geração (A16) MD4E4LL/A Pink 128GB Wi-Fi",
       "loja": "Best Shop Paraguai",
       "valorDolar": 430,
-      "precoCusto": 2656.35,
-      "precoVenda": 3466.72
+      "precoCusto": 2656.44,
+      "precoVenda": 3466.84
     },
     {
       "anuncio": "Apple iPad 11TH Geração (A16) MD4A4LL/A Blue 128GB Wi-Fi",
       "loja": "Best Shop Paraguai",
       "valorDolar": 430,
-      "precoCusto": 2656.35,
-      "precoVenda": 3466.72
+      "precoCusto": 2656.44,
+      "precoVenda": 3466.84
     },
     {
       "anuncio": "Apple iPad 11ª Geração MD3Y4LL/A Wifi 11\" Chip A16 Bionic 128GB - Prata",
       "loja": "Atacado Connect",
       "valorDolar": 438,
-      "precoCusto": 2705.77,
-      "precoVenda": 3531.22
+      "precoCusto": 2705.86,
+      "precoVenda": 3531.34
     },
     {
-      "anuncio": "Apple iPad 11TH Geração (A16) MD3Y4LL/A Silver 128GB Wi-Fi",
-      "loja": "Best Shop Paraguai",
+      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD3Y4LL 128GB 11\" 12MP/12MP - Silver",
+      "loja": "Mega Eletrônicos",
       "valorDolar": 438,
-      "precoCusto": 2705.77,
-      "precoVenda": 3531.22
+      "precoCusto": 2705.86,
+      "precoVenda": 3531.34
     },
     {
-      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4E4LL 128GB 11\" 12MP/12MP - Pink",
-      "loja": "Mega Eletrônicos",
-      "valorDolar": 439,
-      "precoCusto": 2711.95,
-      "precoVenda": 3539.28
-    },
-    {
-      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4A4LL 128GB 11\" 12MP/12MP - Blue",
-      "loja": "Mega Eletrônicos",
-      "valorDolar": 439,
-      "precoCusto": 2711.95,
-      "precoVenda": 3539.28
-    },
-    {
-      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4D4LL 128GB 11\" 12MP/12MP - Yellow",
-      "loja": "Mega Eletrônicos",
-      "valorDolar": 439,
-      "precoCusto": 2711.95,
-      "precoVenda": 3539.28
+      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD3Y4LL 128GB 11\" 12MP/12MP - Silver",
+      "loja": "Mega Eletro",
+      "valorDolar": 438,
+      "precoCusto": 2705.86,
+      "precoVenda": 3531.34
     },
     {
       "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4E4LL 128GB 11\" 12MP/12MP - Pink",
       "loja": "Mega Eletro",
       "valorDolar": 439,
-      "precoCusto": 2711.95,
-      "precoVenda": 3539.28
+      "precoCusto": 2712.04,
+      "precoVenda": 3539.4
     },
     {
       "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4A4LL 128GB 11\" 12MP/12MP - Blue",
       "loja": "Mega Eletro",
       "valorDolar": 439,
-      "precoCusto": 2711.95,
-      "precoVenda": 3539.28
+      "precoCusto": 2712.04,
+      "precoVenda": 3539.4
     },
     {
       "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD4D4LL 128GB 11\" 12MP/12MP - Yellow",
       "loja": "Mega Eletro",
       "valorDolar": 439,
-      "precoCusto": 2711.95,
-      "precoVenda": 3539.28
+      "precoCusto": 2712.04,
+      "precoVenda": 3539.4
     },
     {
       "anuncio": "Apple iPad 11 A16 (2025) 11\" Wifi 128 GB MD4D4LL/A - Amarelo",
       "loja": "Nissei",
-      "valorDolar": 442,
-      "precoCusto": 2730.48,
-      "precoVenda": 3563.46
-    },
-    {
-      "anuncio": "Apple iPad A16 (2025) 11\" Wifi 128 GB MD4A4LL/A - Azul",
-      "loja": "Nissei",
-      "valorDolar": 442,
-      "precoCusto": 2730.48,
-      "precoVenda": 3563.46
-    },
-    {
-      "anuncio": "Apple iPad A16 (2025) 11\" Wi-Fi 128 GB MD4E4LL/A - Rosa",
-      "loja": "Nissei",
-      "valorDolar": 442,
-      "precoCusto": 2730.48,
-      "precoVenda": 3563.46
-    },
-    {
-      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD3Y4LL 128GB 11\" 12MP/12MP - Silver",
-      "loja": "Mega Eletrônicos",
-      "valorDolar": 445,
-      "precoCusto": 2749.01,
-      "precoVenda": 3587.65
-    },
-    {
-      "anuncio": "Apple iPad 11TH Generation (A16) A3354 MD3Y4LL 128GB 11\" 12MP/12MP - Silver",
-      "loja": "Mega Eletro",
-      "valorDolar": 445,
-      "precoCusto": 2749.01,
-      "precoVenda": 3587.65
+      "valorDolar": 440,
+      "precoCusto": 2718.22,
+      "precoVenda": 3547.47
     },
     {
       "anuncio": "Apple iPad A16 (2025) 11\" Wifi 128 GB MD3Y4LL/A - Prata",
       "loja": "Nissei",
-      "valorDolar": 450,
-      "precoCusto": 2779.9,
-      "precoVenda": 3627.96
+      "valorDolar": 440,
+      "precoCusto": 2718.22,
+      "precoVenda": 3547.47
+    },
+    {
+      "anuncio": "Apple iPad A16 (2025) 11\" Wifi 128 GB MD4A4LL/A - Azul",
+      "loja": "Nissei",
+      "valorDolar": 440,
+      "precoCusto": 2718.22,
+      "precoVenda": 3547.47
+    },
+    {
+      "anuncio": "Apple iPad A16 (2025) 11\" Wi-Fi 128 GB MD4E4LL/A - Rosa",
+      "loja": "Nissei",
+      "valorDolar": 440,
+      "precoCusto": 2718.22,
+      "precoVenda": 3547.47
+    },
+    {
+      "anuncio": "Apple iPad A16 (2025) 11\" Wi-Fi 5G 128 GB MD7J4LL/A - Rosa",
+      "loja": "Nissei",
+      "valorDolar": 640,
+      "precoCusto": 3953.77,
+      "precoVenda": 5159.95
+    },
+    {
+      "anuncio": "Apple iPad A16 (2025) 11\" Wi-Fi 5G 128 GB MD7G4LL/A - Blue",
+      "loja": "Nissei",
+      "valorDolar": 650,
+      "precoCusto": 4015.55,
+      "precoVenda": 5240.57
+    },
+    {
+      "anuncio": "Apple iPad A16 (2025) 11\" Wi-Fi 5G 128 GB MD7F4LL/A - Prata",
+      "loja": "Nissei",
+      "valorDolar": 650,
+      "precoCusto": 4015.55,
+      "precoVenda": 5240.57
     }
   ]
 }
